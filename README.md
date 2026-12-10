@@ -134,6 +134,6 @@ I like hard problems, fast feedback loops and teams that ship. If you want to ta
 
 <p align="center">
 <!-- LIVE:UPDATED:START -->
-<sub>Live sections refreshed by GitHub Actions · last run 9 Dec 2026, 11:12 UTC</sub>
+<sub>Live sections refreshed by GitHub Actions · last run 10 Dec 2026, 14:23 UTC</sub>
 <!-- LIVE:UPDATED:END -->
 </p>
